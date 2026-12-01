@@ -1,0 +1,144 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://wasacs.com/#cristina-alfonso-ezpeleta",
+      "name": "Cristina Alfonso Ezpeleta",
+      "alternateName": [
+        "Cristina Alfonso",
+        "María Cristina Alfonso Ezpeleta"
+      ],
+      "givenName": "Cristina",
+      "familyName": "Alfonso Ezpeleta",
+      "gender": "https://schema.org/Female",
+      "jobTitle": "Fundadora de WASACS",
+      "description": "Empresaria española afincada en Madrid, fundadora y titular de WASACS, marca de bolsos y accesorios de cuero vacuno de curtición vegetal hechos artesanalmente en España.",
+      "url": "https://wasacs.com/pages/wasacs-world",
+      "workLocation": {
+        "@type": "Place",
+        "name": "Madrid, España"
+      },
+      "knowsAbout": [
+        "Marroquinería artesanal",
+        "Bolsos de cuero",
+        "Cuero de curtición vegetal",
+        "Moda lenta",
+        "Emprendimiento"
+      ],
+      "memberOf": [
+        {
+          "@type": "Organization",
+          "name": "Netmentora Madrid",
+          "url": "https://www.netmentora.org/madrid/",
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "Réseau Entreprendre",
+            "sameAs": "https://www.wikidata.org/wiki/Q3456540"
+          }
+        }
+      ],
+      "brand": {
+        "@id": "https://wasacs.com/#brand"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142353308",
+        "https://www.linkedin.com/in/cristinaalfonsoezpeleta/"
+      ],
+      "subjectOf": [
+        {
+          "@type": "Article",
+          "headline": "Nuestra socia Cristina Alfonso, ¡una emprendedora recurrente!",
+          "datePublished": "2022-02-24",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Netmentora Madrid"
+          },
+          "url": "https://www.netmentora.org/madrid/2022/02/24/nuestra-socia-cristina-alfonso-una-emprendedora-recurrente/"
+        },
+        {
+          "@type": "Article",
+          "headline": "El sueño de Mafalda",
+          "datePublished": "2026-10-08",
+          "author": {
+            "@type": "Person",
+            "name": "Paula López Medina"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "El mirador"
+          },
+          "url": "https://elmiradorclub.substack.com/p/el-sueno-de-mafalda"
+        },
+        {
+          "@type": "Article",
+          "headline": "Cristina Alfonso se suma a nuestra asociación",
+          "datePublished": "2019-04-10",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Netmentora Madrid"
+          },
+          "url": "https://www.netmentora.org/madrid/2019/04/10/cristina-alfonso-se-suma-a-nuestra-asociacion/"
+        },
+        {
+          "@type": "Article",
+          "headline": "“El liderazgo femenino ya es una palanca de enriquecimiento de las organizaciones”",
+          "datePublished": "2022-03-08",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Corresponsables"
+          },
+          "url": "https://www.corresponsables.com/social/liderazgo-femenino-palanca-enriquecimiento-organizaciones/"
+        }
+      ]
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://wasacs.com/#brand",
+      "name": "WASACS",
+      "alternateName": "Wasacs",
+      "description": "Marca española de bolsos y accesorios de cuero vacuno de curtición vegetal, hechos artesanalmente en España. El nombre une \"wa\", armonía en japonés, y \"sacs\", bolsos en francés.",
+      "url": "https://wasacs.com/",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q142353307",
+        "https://www.instagram.com/wasacs_/"
+      ],
+      "subjectOf": [
+        {
+          "@type": "Article",
+          "headline": "7 marcas de bolsos artesanales",
+          "datePublished": "2022-04-07",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Ikigai Magazine"
+          },
+          "url": "https://ikigaimagazine.com/portfolio/7marcasdebolsosartesanales/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://wasacs.com/#organization",
+      "name": "WASACS",
+      "alternateName": "Wasacs",
+      "url": "https://wasacs.com/",
+      "description": "Tienda en línea y showroom de la marca WASACS: bolsos y accesorios de cuero vacuno de curtición vegetal hechos artesanalmente en España.",
+      "founder": {
+        "@id": "https://wasacs.com/#cristina-alfonso-ezpeleta"
+      },
+      "brand": {
+        "@id": "https://wasacs.com/#brand"
+      },
+      "email": "info@wasacs.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle San Julio, 9",
+        "addressLocality": "Madrid",
+        "addressCountry": "ES"
+      },
+      "sameAs": [
+        "https://www.instagram.com/wasacs_/"
+      ]
+    }
+  ]
+}
