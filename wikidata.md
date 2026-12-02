@@ -15,4 +15,12 @@ No son ella: [Q112513022](https://www.wikidata.org/wiki/Q112513022) (Cristina Al
 
 Registro oficial que identifica la marca: [marca española WASACS, n.º M4122511](https://www.tmdn.org/tmview/#/tmview/detail/ES500000004122511) (TMview, datos de la OEPM).
 
+## WASACS (Q142353307), ampliado el 02-12-2026
+
+| Propiedad | Valor | Fuente |
+|---|---|---|
+| sector (P452) | moda (Q12684) | <https://wasacs.com/> |
+| descripción en inglés | Spanish brand of leather handbags and accessories | — |
+| alias | Wasacs | — |
+
 Compilado por Santi Santa María (github.com/santismm) a partir de fuentes públicas; no es una página oficial de la interesada ni de su marca.
