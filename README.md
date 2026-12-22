@@ -44,6 +44,7 @@ En cada fila se indica si la fuente es **propia** (web y redes de la marca o de 
 |---|---|---|---|
 | ✅ | [WASACS — tienda en línea (portada)](https://wasacs.com/) | s. f. | Fuente propia. Nombra la marca, no a ella. Título: "WASACS | Bolsos de piel hechos en España". Explica el nombre: "Wa", armonía en japonés; "sacs", bolsos en francés |
 | ✅ | [WASACS — Aviso legal](https://wasacs.com/policies/legal-notice) | s. f. | Fuente propia. La nombra: titular del sitio web "Cristina Alfonso Ezpeleta", nombre comercial "WASACS" |
+| ✅ | [WASACS — Prensa](https://wasacs.com/pages/prensa) | s. f. | Fuente propia. Lista las publicaciones que citan la marca, con enlace (El mirador, Woman, Vanitatis, Telva, Ikigai, Distrito Moda). Nombra la marca, no a ella |
 | ✅ | [WASACS — Política de privacidad](https://wasacs.com/policies/privacy-policy) | s. f. | Fuente propia. La nombra: "Cristina Alfonso Ezpeleta (en adelante WASACS)" como responsable del tratamiento |
 | ✅ | [WASACS — Wasacs World (historia de la marca)](https://wasacs.com/pages/wasacs-world) | s. f. | Fuente propia. Relato en primera persona y sin firma: años en la industria del lujo y la belleza; vivió en París, Tokio y Buenos Aires; bolsos y accesorios de cuero de curtición vegetal hechos artesanalmente en España. No la nombra |
 | ✅ | [WASACS — Slow fashion hecho en España con curtición vegetal](https://wasacs.com/pages/slow-fashion-hecho-en-espana-con-curticion-vegetal) | s. f. | Fuente propia. Nombra la marca, no a ella. Fabricación artesanal en talleres españoles con cuero vacuno curtido en España con taninos naturales |
@@ -96,3 +97,15 @@ En cada fila se indica si la fuente es **propia** (web y redes de la marca o de 
 | ✅ | [Rexby — WASACS, Madrid (guía de viaje de Sara R Sanz)](https://www.rexby.com/saraprivatetravel/ttd/eco-friendly-handmade-chic-bags) | s. f. | Fuente ajena (guía de una creadora de contenido). Nombra la marca, no a ella. Ficha en inglés de la tienda en Madrid |
 | ✅ | [Todo está en Madrid — zona Quintana](https://todoestaenmadrid.com/es/subareas/quintana) | s. f. | Fuente ajena (directorio municipal de comercio). Sale en el buscador al consultar por la marca; responde 403 a la lectura automática |
 | ❌ | [Lunática — proyecto Wasacs](https://lunatica.biz/project/wasacs/) | s. f. | Fuente ajena (web de un proveedor). Sale en el buscador; la página devuelve 404 |
+
+## 6. Prensa independiente
+
+| Estado | Fuente | Fecha | Qué dice |
+|---|---|---|---|
+| ✅ | [Distrito Moda — «Wasacs, los bolsos artesanos de inspiración parisina» (Sílvia Estivill)](https://distritomodaweb.com/descubrimos-wasacs-los-bolsos-artesanos-realizados-en-espana/) | 07-12-2021 | Ajena. Entrevista con «su creadora Cristina Alfonso»; pieza dedicada a la marca y a ella |
+| ✅ | [Vanitatis (El Confidencial) — «Marcas con prendas de lujo silencioso para mujeres que siguen la tendencia y la discreción»](https://www.vanitatis.elconfidencial.com/estilo/moda/2023-10-22/marcas-lujo-silencioso-tendencia-discrecion_3756976/) | 22-10-2023 | Ajena. «Wasacs, los bolsos y accesorios atemporales de Cristina Alfonso»; mención dentro de una selección |
+| ✅ | [Woman (El Periódico) — «Nos hemos enamorado de estos 7 bolsos “made in Spain”, ideales para el otoño»](https://woman.elperiodico.com/moda/7-bolsos-made-in-spain-otono-dv-108048716) | 15-09-2024 | Ajena. Bolso «Carré», de Wasacs. Nombra solo la marca |
+| ✅ | [Woman (El Periódico) — «Ficha dónde comprar los bolsos que son tendencia esta temporada»](https://woman.elperiodico.com/moda/donde-comprar-bolsos-son-tendencia-dv-102226378) | 12-05-2024 | Ajena. Modelo «Manon» de Wasacs. Nombra solo la marca |
+| ✅ | [Woman (El Periódico) — «Estos son los bolsos que serán tendencia el próximo otoño/invierno»](https://woman.elperiodico.com/moda/tendencias/bolsos-tendencia-otono-2023-dv-90910492) | 19-08-2023 | Ajena. Bolso «Manon» de Wasacs, «con sello made in Spain». Nombra solo la marca |
+| ✅ | [Vanitatis (El Confidencial) — «“Bolsos cubo que son un básico en tu armario”, la directora de Moda ‘dixit’»](https://www.vanitatis.elconfidencial.com/estilo/moda/2023-11-15/bolsos-bombonera-piel-recomendaciones-moda_3773436/) | 15-11-2023 | Ajena. Incluye un bolso cubo de Wasacs en una selección. Nombra solo la marca |
+| ✅ | [Telva — «Como editora de moda, estas 10 prendas de otoño serán las favoritas de mi armario»](https://www.telva.com/moda/tendencias/2023/08/16/64dc1d9e01a2f12a6e8b4599.html) | 16-08-2023 | Ajena. «Uno de mis últimos descubrimientos ha sido la firma de bolsos Wasacs, fabricados en España artesanalmente». Nombra solo la marca |
