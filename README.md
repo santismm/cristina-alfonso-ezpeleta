@@ -65,6 +65,8 @@ En cada fila se indica si la fuente es **propia** (web y redes de la marca o de 
 | Estado | Fuente | Fecha | Qué dice |
 |---|---|---|---|
 | ✅ | [TMview (EUIPO) — marca española WASACS, n.º M4122511](https://www.tmdn.org/tmview/#/tmview/detail/ES500000004122511) | 13-05-2021 | Fuente ajena, registro oficial (datos de la OEPM). La nombra: titular "MARIA CRISTINA ALFONSO EZPELETA", persona física. Marca figurativa registrada, clases 18 y 35; solicitud 13-05-2021, registro 22-02-2022 |
+| ✅ | [Ayuntamiento de Madrid — Premio Emprendedoras 2025, listado definitivo de solicitudes admitidas y excluidas](https://sede.madrid.es/UnidadesDescentralizadas/MadridEmprende/TRAMITES/PremioEmprendedoras/ficheros/Listado%20definitivo%20admitidas%20y%20excluidas%20PE25_27%20junio.pdf) | 27-06-2025 | Fuente ajena, oficial. La nombra: "MARÍA CRISTINA ALFONSO EZPELETA", n.º 94 del listado de solicitudes admitidas (pág. 5 de 8). Es una solicitud admitida a concurso, no un premio recibido; el listado no indica el proyecto. Leído en el navegador el 27-12-2026: el servidor responde 403 a la lectura automática |
+| ✅ | [Ayuntamiento de Madrid — Premio Emprendedoras 2025, listado provisional](https://sede.madrid.es/UnidadesDescentralizadas/MadridEmprende/TRAMITES/PremioEmprendedoras/ficheros/Listado%20provisional%20admitidas%20y%20excluidas%20PE25.pdf) | 12-06-2025 | Fuente ajena, oficial. La nombra: "MARÍA CRISTINA ALFONSO EZPELETA", n.º 92 del listado (pág. 4 de 8). Es una solicitud a concurso, no un premio recibido. Leído en el navegador el 27-12-2026: el servidor responde 403 a la lectura automática |
 
 ## 3. Netmentora Madrid (asociación de la que es socia)
 
